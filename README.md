@@ -2,15 +2,15 @@
 
 **Evidence from Greek Private Firms and a Measurement-Error Experiment**
 
-MSc Thesis in Financial Technology (Fintech) · National and Kapodistrian University of Athens · 2026 · Author: Sofia Antonakou
+Working paper · 2026 · Author: Sofia Antonakou
 
 ---
 
 ## Overview
 
-This repository contains the analysis code for the thesis. The study forecasts next-year return on assets (ROA) for 2,000 Greek private firms (20,000 firm-years, 2016–2025). The financial data were extracted automatically from statements filed with the General Commercial Registry of Greece (ΓΕΜΗ).
+This repository contains the analysis code for the paper. The study forecasts next-year return on assets (ROA) for 2,000 Greek private firms (20,000 firm-years, 2016–2025). The financial data were extracted automatically from statements filed with the General Commercial Registry of Greece (ΓΕΜΗ).
 
-The thesis asks where the advantage of machine-learning models over a persistence benchmark comes from: from information in the financial ratios, from the firm's own profit history, or from errors in automatically extracted data.
+The paper asks where the advantage of machine-learning models over a persistence benchmark comes from: from information in the financial ratios, from the firm's own profit history, or from errors in automatically extracted data.
 
 ## Main findings
 
@@ -35,14 +35,14 @@ The thesis asks where the advantage of machine-learning models over a persistenc
 
 ## Data availability
 
-The panel is built from filings and registry metadata published by ΓΕΜΗ under its [Open Data terms of use](https://opendata.businessportal.gr/license/). **Neither the underlying filings nor the constructed panel are included in this repository**, so the notebooks are shared for transparency and cannot be run end to end without the data. The derived data and the `thesis_tables` notebook are available from the author upon request.
+The panel is built from filings and registry metadata published by ΓΕΜΗ under its [Open Data terms of use](https://opendata.businessportal.gr/license/). **Neither the underlying filings nor the constructed panel are included in this repository**, so the notebooks are shared for transparency and cannot be run end to end without the data. The derived data and the `paper_tables` notebook are available from the author upon request.
 
 ## Citation
 
-If you refer to this work, please cite the thesis:
+If you refer to this work, please cite the paper:
 
-> Antonakou, S. (2026) *Where Does the Apparent Advantage of Machine Learning in Profitability Forecasting Come From? Evidence from Greek Private Firms and a Measurement-Error Experiment*. MSc thesis, National and Kapodistrian University of Athens.
+> Antonakou, S. (2026) *Where Does the Apparent Advantage of Machine Learning in Profitability Forecasting Come From? Evidence from Greek Private Firms and a Measurement-Error Experiment*. Working paper.
 
 ## License
 
-© 2026 Sofia Antonakou. All rights reserved. The code is published for reading and verification of the thesis results. Please contact the author before reusing it.
+© 2026 Sofia Antonakou. All rights reserved. The code is published for reading and verification of the paper's results. Please contact the author before reusing it.
